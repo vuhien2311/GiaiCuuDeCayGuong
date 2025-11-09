@@ -1,0 +1,37 @@
+{
+  "app_id": "271862712362996828",
+  "build": { "folder": "out" },
+
+  "app": {
+    "title": "AppTesth",
+    "headerTitle": "AppTesth",
+    "headerColor": "#1843EF",
+    "textColor": "white",
+    "leftButton": "back",
+    "statusBar": "normal",
+    "actionBarHidden": false,
+    "hideAndroidBottomNavigationBar": false,
+    "hideIOSSafeAreaBottom": false
+  },
+
+  "listCSS": ["_next/static/css/fd22f280dc74dde6.css"],
+
+  "listSyncJS": [
+    "bootstrap.js",
+    "_next/static/chunks/polyfills-78c92fac7aa8fdd8.js",
+    "_next/static/chunks/webpack-43257c66b8cca750.js",
+    "_next/static/chunks/framework-64ad27b21261a9ce.js",
+    "_next/static/chunks/main-a4f92f2e70ca3554.js",
+    "_next/static/chunks/pages/_app-753213cf38d40131.js",
+    "_next/static/chunks/664-fe029c8b38e64ec1.js"
+  ],
+
+  "listAsyncJS": [
+    "_next/static/chunks/pages/index-0b9fe17aa34b2078.js",
+    "_next/static/chunks/pages/apply/basic-c0ce1c191483e405.js",
+    "_next/static/chunks/pages/apply/details-342ee2e629fca534.js",
+    "_next/static/chunks/pages/apply/success-ef9fd91b6432ee62.js",
+    "_next/static/K9c6y88sqvb1XLsAQ9vqB/_buildManifest.js",
+    "_next/static/K9c6y88sqvb1XLsAQ9vqB/_ssgManifest.js"
+  ]
+}
